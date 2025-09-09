@@ -1,0 +1,44 @@
+*{
+  margin: 0;
+  padding: 0;
+}
+body {
+  font-family: "Roboto Mono", monospace;
+  /* margin: 40px; */
+}
+h1 {
+  color: #333;
+  font-family: "Roboto Mono", monospace;
+}
+form,
+.search {
+  font-family: "Roboto Mono", monospace;
+  margin-bottom: 1em;
+  
+}
+input,
+button {
+  font-family: "Roboto Mono", monospace;
+  padding: 0.5em;
+  margin-right: 0.5em;
+}
+table {
+  font-family: "Roboto Mono", monospace;
+  border-collapse: collapse;
+  width: 100%;
+}
+th,
+td {
+  border: 1px solid #ccc;
+  padding: 0.5em;
+  text-align: left;
+}
+th {
+  background: #f0f0f0;
+}
+tr:nth-child(even) {
+  background: #fafafa;
+}
+.actions button {
+  margin-right: 0.3em;
+}
